@@ -1,0 +1,224 @@
+/* CODE BY -ELIE- */
+
+@font-face {
+    font-family: "Ramillas";
+    src: url("../fonts/Ramillas-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Ramillas";
+    src: url("../fonts/Ramillas-Bold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Ramillas", Georgia, serif;
+    color: rgb(51, 81, 51);
+}
+
+#carouselExampleIndicators {
+    margin-bottom: 50px;
+}
+
+.carousel-img {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 40vh;
+    }
+}
+@media (max-width: 480px) {
+    .carousel-img {
+        height: 35vh;
+    }
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    z-index: 1
+}
+
+.shop-container {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+#container-2 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+
+}
+
+.shop-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 3em;
+    gap: 2em;
+}
+
+.shop-row.team {
+    justify-content: center;
+    gap: 2.5em;
+    margin-bottom: 3em;
+    padding: 0 1em;
+}
+
+.shop-col {
+    flex-basis: 31%;
+    min-width: 280px;
+    max-width: 380px;
+}
+
+.shop-col1 {
+    flex-basis: 48%;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.shop-col2 {
+    flex-basis: 22%;
+    min-width: 240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.shop-item-title {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.7em;
+    color: rgb(0, 105, 62);
+    margin-bottom: 1em;
+}
+
+.shop-item-image1 {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.shop-item-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 6px 6px 0 0;
+}
+
+.shop-item-image2 {
+    max-width: 260px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.fading {
+    opacity: 0.5;
+}
+
+.fading:hover {
+    opacity: 1;
+}
+
+.description {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.team .description {
+    line-height: 1.25em;
+}
+
+.slogan {
+    width: 100%;
+    text-align: center;
+    margin: 2em 0;
+    color: rgb(0, 105, 62);
+    font-weight: 600;
+    letter-spacing: 3px;
+    /*Shade Effect on the slogans*/
+    background-color: #f0f0f0;
+    padding: 40px 0;    
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 1284px) {
+    .shop-col2 {
+        flex-basis: 30%;
+    }
+}
+
+@media (max-width: 992px) {
+    .shop-col {
+        flex-basis: 48%;
+    }
+    .shop-col2 {
+        flex-basis: 45%;
+    }
+    .shop-col1 {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .shop-row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .slogan {
+        margin: 2em 0;
+        padding: 30px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .shop-row{
+        flex-direction: column;
+        align-items: center;
+    }
+    .shop-col,
+    .shop-col1,
+    .shop-col2{
+        flex-basis: 100%;
+    }
+    .shop-item-image2{
+        max-width: 220px;
+        height: 280px;
+    }
+    .footer-nav{
+        display: none;
+    }
+    .slogan{
+        text-align: center;
+        margin: 1.5em 0;
+        font-size: 1.5rem;
+        color: #00693e;
+        background-color: #f0f0f0;
+        padding: 20px 0;    
+    }  
+}
